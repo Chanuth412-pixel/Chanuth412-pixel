@@ -154,7 +154,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/neuml/txtai">neuml/txtai</a>
 
-⭐ 13.7k · Python · **2 merged PRs**
+⭐ 13.8k · Python · **2 merged PRs**
 
 - <code>Bug Fix</code> <a href="https://github.com/neuml/txtai/pull/1668">Skip empty filtered batches in ServiceTask</a>
 - <code>Bug Fix</code> <a href="https://github.com/neuml/txtai/pull/1659">Fix inconsistent label filtering in the Labels pipeline</a>
