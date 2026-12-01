@@ -146,7 +146,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/pypa/build">pypa/build</a>
 
-⭐ 864 · Python · **3 merged PRs**
+⭐ 865 · Python · **3 merged PRs**
 
 - <code>Bug Fix</code> <a href="https://github.com/pypa/build/pull/1283">Fix troubleshooting hint when build isolation is disabled</a>
 - <code>Documentation</code> <a href="https://github.com/pypa/build/pull/1282">Update macOS runners in CI documentation</a>
