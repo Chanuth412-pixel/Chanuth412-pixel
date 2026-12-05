@@ -168,13 +168,13 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/kestra-io/kestra">kestra-io/kestra</a>
 
-⭐ 30.4k · Java · **1 merged PR**
+⭐ 30.5k · Java · **1 merged PR**
 
 - <code>Bug Fix</code> <a href="https://github.com/kestra-io/kestra/pull/23108">fix(ui): display missing branches in flowable blocks</a>
 
 #### <a href="https://github.com/grafana/loki">grafana/loki</a>
 
-⭐ 29.3k · Go · **1 merged PR**
+⭐ 29.4k · Go · **1 merged PR**
 
 - <code>Bug Fix</code> <a href="https://github.com/grafana/loki/pull/26723">fix(logcli): Return error in case `fmt` command fails to write output</a>
 
