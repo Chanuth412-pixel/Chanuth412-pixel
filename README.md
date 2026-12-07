@@ -115,7 +115,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 <table>
   <tr>
-    <td align="center">Merged PRs<br><strong>22</strong></td>
+    <td align="center">Merged PRs<br><strong>23</strong></td>
     <td align="center">Repositories<br><strong>7</strong></td>
     <td align="center">Primary languages<br><strong>4</strong></td>
   </tr>
@@ -152,6 +152,13 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 - <code>Documentation</code> <a href="https://github.com/pypa/build/pull/1282">Update macOS runners in CI documentation</a>
 - <code>Documentation</code> <a href="https://github.com/pypa/build/pull/1281">Fixed the missing src directory in tutorial</a>
 
+#### <a href="https://github.com/kestra-io/kestra">kestra-io/kestra</a>
+
+⭐ 30.5k · Java · **2 merged PRs**
+
+- <code>Bug Fix</code> <a href="https://github.com/kestra-io/kestra/pull/23516">fix(core): fail namespace uploads when source files are missing</a>
+- <code>Bug Fix</code> <a href="https://github.com/kestra-io/kestra/pull/23108">fix(ui): display missing branches in flowable blocks</a>
+
 #### <a href="https://github.com/neuml/txtai">neuml/txtai</a>
 
 ⭐ 13.8k · Python · **2 merged PRs**
@@ -165,12 +172,6 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 - <code>Bug Fix</code> <a href="https://github.com/terrakube-io/terrakube/pull/3922">fix(ui): correctly remove trailing .git from repository URLs</a>
 - <code>Documentation</code> <a href="https://github.com/terrakube-io/terrakube/pull/3921">docs(telemetry): fix telemetry compose README instructions</a>
-
-#### <a href="https://github.com/kestra-io/kestra">kestra-io/kestra</a>
-
-⭐ 30.5k · Java · **1 merged PR**
-
-- <code>Bug Fix</code> <a href="https://github.com/kestra-io/kestra/pull/23108">fix(ui): display missing branches in flowable blocks</a>
 
 #### <a href="https://github.com/grafana/loki">grafana/loki</a>
 
