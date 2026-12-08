@@ -115,7 +115,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 <table>
   <tr>
-    <td align="center">Merged PRs<br><strong>23</strong></td>
+    <td align="center">Merged PRs<br><strong>24</strong></td>
     <td align="center">Repositories<br><strong>7</strong></td>
     <td align="center">Primary languages<br><strong>4</strong></td>
   </tr>
@@ -123,17 +123,18 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/kubescape/kubescape">kubescape/kubescape</a>
 
-⭐ 12k · Go · **12 merged PRs**
+⭐ 12k · Go · **13 merged PRs**
 
+- <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/6208">fix(diff): keep available fix versions for duplicate findings</a>
 - <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/5865">fix(imagescan): respect the OS defined in the Pod spec</a>
 - <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/5815">fix(config): preserve saved settings during configuration updates</a>
 - <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/5741">fix(policy): return an error when no test cases are found</a>
 - <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/5644">fix(rules): detect node-proxy grants restricted to named nodes</a>
-- <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/5718">fix(download): return errors from bulk control downloads</a>
 
 <details>
-<summary>View 7 more contributions</summary>
+<summary>View 8 more contributions</summary>
 
+- <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/5718">fix(download): return errors from bulk control downloads</a>
 - <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/5602">fix(completion): preserve typed case and trim selected formats</a>
 - <code>Feature</code> <a href="https://github.com/kubescape/kubescape/pull/5578">feat(completion): add scan flag value completions</a>
 - <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/5446">fix(install): reset terminal colors when install.sh exits</a>
