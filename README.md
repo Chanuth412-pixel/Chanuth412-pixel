@@ -176,7 +176,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/grafana/loki">grafana/loki</a>
 
-⭐ 29.4k · Go · **1 merged PR**
+⭐ 29.6k · Go · **1 merged PR**
 
 - <code>Bug Fix</code> <a href="https://github.com/grafana/loki/pull/26723">fix(logcli): Return error in case `fmt` command fails to write output</a>
 
