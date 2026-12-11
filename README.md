@@ -147,7 +147,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/pypa/build">pypa/build</a>
 
-⭐ 866 · Python · **3 merged PRs**
+⭐ 867 · Python · **3 merged PRs**
 
 - <code>Bug Fix</code> <a href="https://github.com/pypa/build/pull/1283">Fix troubleshooting hint when build isolation is disabled</a>
 - <code>Documentation</code> <a href="https://github.com/pypa/build/pull/1282">Update macOS runners in CI documentation</a>
@@ -182,7 +182,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/home-assistant/home-assistant.io">home-assistant/home-assistant.io</a>
 
-⭐ 10.3k · HTML · **1 merged PR**
+⭐ 10.4k · HTML · **1 merged PR**
 
 - <code>Documentation</code> <a href="https://github.com/home-assistant/home-assistant.io/pull/50530">docs: fix broken FAQ links</a>
 
