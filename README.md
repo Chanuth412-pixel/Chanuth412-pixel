@@ -169,7 +169,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/terrakube-io/terrakube">terrakube-io/terrakube</a>
 
-⭐ 1k · Java · **2 merged PRs**
+⭐ 1.1k · Java · **2 merged PRs**
 
 - <code>Bug Fix</code> <a href="https://github.com/terrakube-io/terrakube/pull/3922">fix(ui): correctly remove trailing .git from repository URLs</a>
 - <code>Documentation</code> <a href="https://github.com/terrakube-io/terrakube/pull/3921">docs(telemetry): fix telemetry compose README instructions</a>
