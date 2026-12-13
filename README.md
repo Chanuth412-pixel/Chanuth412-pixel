@@ -123,7 +123,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/kubescape/kubescape">kubescape/kubescape</a>
 
-⭐ 12k · Go · **13 merged PRs**
+⭐ 12.1k · Go · **13 merged PRs**
 
 - <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/6208">fix(diff): keep available fix versions for duplicate findings</a>
 - <code>Bug Fix</code> <a href="https://github.com/kubescape/kubescape/pull/5865">fix(imagescan): respect the OS defined in the Pod spec</a>
@@ -176,7 +176,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/grafana/loki">grafana/loki</a>
 
-⭐ 29.6k · Go · **1 merged PR**
+⭐ 29.7k · Go · **1 merged PR**
 
 - <code>Bug Fix</code> <a href="https://github.com/grafana/loki/pull/26723">fix(logcli): Return error in case `fmt` command fails to write output</a>
 
