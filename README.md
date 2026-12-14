@@ -115,8 +115,8 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 <table>
   <tr>
-    <td align="center">Merged PRs<br><strong>24</strong></td>
-    <td align="center">Repositories<br><strong>7</strong></td>
+    <td align="center">Merged PRs<br><strong>25</strong></td>
+    <td align="center">Repositories<br><strong>8</strong></td>
     <td align="center">Primary languages<br><strong>4</strong></td>
   </tr>
 </table>
@@ -179,6 +179,12 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 ⭐ 29.7k · Go · **1 merged PR**
 
 - <code>Bug Fix</code> <a href="https://github.com/grafana/loki/pull/26723">fix(logcli): Return error in case `fmt` command fails to write output</a>
+
+#### <a href="https://github.com/PrefectHQ/fastmcp">PrefectHQ/fastmcp</a>
+
+⭐ 29k · Python · **1 merged PR**
+
+- <code>Bug Fix</code> <a href="https://github.com/PrefectHQ/fastmcp/pull/6778">Fix missing docstring parameter descriptions</a>
 
 #### <a href="https://github.com/home-assistant/home-assistant.io">home-assistant/home-assistant.io</a>
 
