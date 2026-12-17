@@ -147,7 +147,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/pypa/build">pypa/build</a>
 
-⭐ 867 · Python · **3 merged PRs**
+⭐ 868 · Python · **3 merged PRs**
 
 - <code>Bug Fix</code> <a href="https://github.com/pypa/build/pull/1283">Fix troubleshooting hint when build isolation is disabled</a>
 - <code>Documentation</code> <a href="https://github.com/pypa/build/pull/1282">Update macOS runners in CI documentation</a>
@@ -162,7 +162,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/neuml/txtai">neuml/txtai</a>
 
-⭐ 13.8k · Python · **2 merged PRs**
+⭐ 13.9k · Python · **2 merged PRs**
 
 - <code>Bug Fix</code> <a href="https://github.com/neuml/txtai/pull/1668">Skip empty filtered batches in ServiceTask</a>
 - <code>Bug Fix</code> <a href="https://github.com/neuml/txtai/pull/1659">Fix inconsistent label filtering in the Labels pipeline</a>
