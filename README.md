@@ -147,7 +147,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/pypa/build">pypa/build</a>
 
-⭐ 868 · Python · **3 merged PRs**
+⭐ 869 · Python · **3 merged PRs**
 
 - <code>Bug Fix</code> <a href="https://github.com/pypa/build/pull/1283">Fix troubleshooting hint when build isolation is disabled</a>
 - <code>Documentation</code> <a href="https://github.com/pypa/build/pull/1282">Update macOS runners in CI documentation</a>
@@ -182,7 +182,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/PrefectHQ/fastmcp">PrefectHQ/fastmcp</a>
 
-⭐ 29k · Python · **1 merged PR**
+⭐ 29.1k · Python · **1 merged PR**
 
 - <code>Bug Fix</code> <a href="https://github.com/PrefectHQ/fastmcp/pull/6778">Fix missing docstring parameter descriptions</a>
 
