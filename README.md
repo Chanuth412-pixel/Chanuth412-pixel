@@ -155,7 +155,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/kestra-io/kestra">kestra-io/kestra</a>
 
-⭐ 30.5k · Java · **2 merged PRs**
+⭐ 30.6k · Java · **2 merged PRs**
 
 - <code>Bug Fix</code> <a href="https://github.com/kestra-io/kestra/pull/23516">fix(core): fail namespace uploads when source files are missing</a>
 - <code>Bug Fix</code> <a href="https://github.com/kestra-io/kestra/pull/23108">fix(ui): display missing branches in flowable blocks</a>
