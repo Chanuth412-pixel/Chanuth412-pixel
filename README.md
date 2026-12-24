@@ -188,7 +188,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/home-assistant/home-assistant.io">home-assistant/home-assistant.io</a>
 
-⭐ 10.4k · HTML · **1 merged PR**
+⭐ 10.5k · HTML · **1 merged PR**
 
 - <code>Documentation</code> <a href="https://github.com/home-assistant/home-assistant.io/pull/50530">docs: fix broken FAQ links</a>
 
