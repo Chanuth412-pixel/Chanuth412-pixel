@@ -182,7 +182,7 @@ I'm interested in **software engineering, AI/ML, cloud infrastructure, and autom
 
 #### <a href="https://github.com/PrefectHQ/fastmcp">PrefectHQ/fastmcp</a>
 
-⭐ 29.1k · Python · **1 merged PR**
+⭐ 29.2k · Python · **1 merged PR**
 
 - <code>Bug Fix</code> <a href="https://github.com/PrefectHQ/fastmcp/pull/6778">Fix missing docstring parameter descriptions</a>
 
